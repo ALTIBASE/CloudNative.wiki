@@ -1,0 +1,135 @@
+
+        <div class="wiki-content">
+                           
+        <hr /><h1 id="WhattodowheninstallingAltibaseonWindows,anditsays&quot;Ithasalreadybeeninstalled&quot;-Situation">Situation</h1><p>If the user repeats Altibase installation and uninstallation on Windows, it may not install normally.</p><p>As for the error, if the user tries to install the full package, the user will get an error saying that it is already installed. In addition, if the user tries to patch it, it will get an error saying that it cannot be done.</p><h1 id="WhattodowheninstallingAltibaseonWindows,anditsays&quot;Ithasalreadybeeninstalled&quot;-Solution">Solution</h1><p>The above situation is because the Altibase program registered in the registry has not been deleted normally.</p><p>So, the user has to delete the entry from the registry.</p><p>Here is how to run the registry: (Windows Start -&gt; Run -&gt; Run regedit.exe)</p><p>Below is the item to be deleted.</p><div class="table-wrap"><table class="confluenceTable"><tbody><tr><th class="confluenceTh"><p><span style="color: rgb(0,51,102);">computer\HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\</span><span style="color: rgb(0,51,102);">Altibase Corp.,</span></p></th></tr></tbody></table></div><p><img class="confluence-embedded-image" src="/download/attachments/16875943/altibase_registry.png?version=1&amp;modificationDate=1614737323000&amp;api=v2" data-image-src="/download/attachments/16875943/altibase_registry.png?version=1&amp;modificationDate=1614737323000&amp;api=v2"></p><p>If the user deletes the above item, it is cleaned up in the registry, so the user can proceed with the install the Altibase normally.</p><p> </p><p> </p>
+
+                
+        
+    
+        </div>
+
+        <!--
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:dc="http://purl.org/dc/elements/1.1/"
+         xmlns:trackback="http://madskills.com/public/xml/rss/module/trackback/">
+         <rdf:Description
+    rdf:about="https://docs.altibase.com/pages/viewpage.action?pageId=16875943"
+    dc:identifier="https://docs.altibase.com/pages/viewpage.action?pageId=16875943"
+    dc:title="What to do when installing Altibase on Windows, and it says &quot;It has already been installed&quot;"
+    trackback:ping="https://docs.altibase.com/rpc/trackback/16875943"/>
+</rdf:RDF>
+-->
+
+            
+    
+
+
+
+<div id="labels-section" class="pageSection group">
+    <div class="labels-section-content content-column" entityid="16875943" entitytype="page">
+	<div class="labels-content">
+		
+    <ul class="label-list label-list-right ">
+            <li class="no-labels-message">
+            No labels
+        </li>
+            </ul>
+
+    </div>
+</div></div>
+
+            
+            
+
+
+
+
+            
+    
+
+
+
+
+
+
+
+
+                    
+    
+<div id="comments-section" class="pageSection group">
+        
+    
+    
+    
+            <div class="bottom-comment-panels comment-panels">
+                                    
+    
+
+
+    
+            </div>
+    
+    </div>
+
+
+            
+</div>
+
+
+    
+
+
+
+
+    
+    
+
+    
+    
+    
+
+
+
+
+
+
+
+
+</div>
+  
+    </div>
+</div>
+
+
+        
+            
+
+<div id="footer" role="contentinfo">
+    <section class="footer-body">
+
+                                        
+        
+
+        <ul id="poweredby">
+            <li class="noprint">Powered by <a href="http://www.atlassian.com/software/confluence" class="hover-footer-link">Atlassian Confluence</a> <span id='footer-build-information'>5.6.4</span>, <a href="http://www.atlassian.com/software/confluence/overview/team-collaboration-software?utm_source=confluence-footer" class="hover-footer-link">Team Collaboration Software</a></li>
+            <li class="print-only">Printed by Atlassian Confluence 5.6.4, Team Collaboration Software.</li>
+            <li class="noprint"><a href="https://jira.atlassian.com/browse/CONF" class="hover-footer-link">Report a bug</a></li>
+            <li class="noprint"><a href="http://www.atlassian.com/about/connected.jsp?s_kwcid=Confluence-stayintouch" class="hover-footer-link">Atlassian News</a></li>
+        </ul>
+
+        
+
+        <div id="footer-logo"><a href="http://www.atlassian.com/">Atlassian</a></div>
+
+                    <ul id="poweredby"> 
+<li class="print">
+Copyright © 2014, Altibase. All rights reserved.
+</li>
+</ul>
+
+
+
+        
+    </section>
+</div>
+
